@@ -1,0 +1,12 @@
+yfinance
+pandas
+numpy
+statsmodels
+tensorflow
+scikit-learn
+vaderSentiment
+pandas-ta
+requests
+streamlit
+
+pip install -r requirements.txt

@@ -1,0 +1,5 @@
+STOCKS = ["AAPL","MSFT","AMZN","TSLA","JPM"]
+
+NEWS_API_KEY = ""
+
+START_DATE = "2018-01-01"
